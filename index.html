@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leia Bleich, AAPC, CMCC | Family Counselor & Coach</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cormorant Garamond for editorial serif & Plus Jakarta Sans for clean modern sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#172536',
+                        lavender: '#D9D1E6',
+                        powder: '#C7DCE1',
+                        ivory: '#F8F5EF',
+                        terracotta: '#B86F5D',
+                        slate: '#39434C',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F8F5EF;
+            color: #172536;
+            overflow-x: hidden;
+        }
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F8F5EF;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D9D1E6;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #B86F5D;
+        }
+    </style>
+</head>
+<body class="bg-[#F8F5EF] text-[#172536] antialiased selection:bg-[#B86F5D] selection:text-white">
+
+    <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#F8F5EF]/85 backdrop-blur-md border-b border-[#172536]/10 py-4 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="#" class="group">
+                <span class="font-serif text-2xl font-bold tracking-tight text-[#172536] group-hover:text-[#B86F5D] transition-colors">Leia Bleich</span>
+                <span class="block text-[10px] uppercase tracking-widest text-[#39434C] font-medium">AAPC · CMCC</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-[#39434C]">
+                <a href="#about" class="hover:text-[#B86F5D] transition-colors">About</a>
+                <a href="#support" class="hover:text-[#B86F5D] transition-colors">Support</a>
+                <a href="#approach" class="hover:text-[#B86F5D] transition-colors">Approach</a>
+                <a href="#contact" class="hover:text-[#B86F5D] transition-colors">Contact</a>
+            </nav>
+
+            <!-- CTA Header Button -->
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#contact" class="inline-flex items-center text-sm font-semibold tracking-wide text-[#172536] hover:text-[#B86F5D] transition-all group">
+                    <span>Begin a Conversation</span>
+                    <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-[#172536] focus:outline-none p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-[#F8F5EF] border-b border-[#172536]/10 px-6 py-6 shadow-xl transition-all">
+            <div class="flex flex-col space-y-4 text-lg font-medium text-[#172536]">
+                <a href="#about" class="mobile-link hover:text-[#B86F5D]">About</a>
+                <a href="#support" class="mobile-link hover:text-[#B86F5D]">Support</a>
+                <a href="#approach" class="mobile-link hover:text-[#B86F5D]">Approach</a>
+                <a href="#contact" class="mobile-link hover:text-[#B86F5D]">Contact</a>
+                <div class="pt-4 border-t border-[#172536]/10">
+                    <a href="#contact" class="mobile-link inline-flex items-center text-[#B86F5D] font-semibold">
+                        <span>Begin a Conversation</span>
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 px-6 md:px-12 overflow-hidden bg-[#F8F5EF]">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            
+            <!-- Left Text Content -->
+            <div class="lg:col-span-6 z-10 space-y-8">
+                <div class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#C7DCE1]/40 border border-[#C7DCE1] text-xs font-semibold uppercase tracking-widest text-[#39434C]">
+                    FAMILY COUNSELING · MONSEY, NY
+                </div>
+                
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal leading-[1.15] text-[#172536]">
+                    Sometimes, the first step forward is simply <span class="italic text-[#B86F5D]">being heard</span>.
+                </h1>
+                
+                <p class="text-lg md:text-xl text-[#39434C] font-normal leading-relaxed max-w-xl">
+                    Family counseling and coaching focused on emotional well-being, understanding, and meaningful next steps.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-start sm:items-center space-y-4 sm:space-y-0 sm:space-x-6 pt-2">
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-[#B86F5D] text-white font-medium hover:bg-[#a05a49] transition-all transform hover:-translate-y-0.5 shadow-lg shadow-[#B86F5D]/20 group">
+                        <span>Start a Conversation</span>
+                        <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                    
+                    <a href="tel:8452820606" class="inline-flex items-center text-base font-semibold text-[#172536] hover:text-[#B86F5D] transition-colors py-2">
+                        <svg class="w-5 h-5 mr-2.5 text-[#B86F5D]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        <span>845-282-0606</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Layered Image (Image 1 - Family Discussion) -->
+            <div class="lg:col-span-6 relative">
+                <div class="relative mx-auto max-w-lg lg:max-w-none">
+                    <div class="absolute -inset-4 bg-[#D9D1E6]/50 rounded-[3rem] filter blur-2xl -z-10 transform rotate-3"></div>
+                    
+                    <div class="relative overflow-hidden rounded-[2.5rem] shadow-2xl border-4 border-white/80 aspect-[4/3] bg-[#C7DCE1]">
+                        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=1200&auto=format&fit=crop" 
+                             alt="Family discussion and support" 
+                             class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                             onerror="this.src='https://placehold.co/800x600/C7DCE1/172536?text=Family+Discussion'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#172536]/30 via-transparent to-transparent"></div>
+                    </div>
+
+                    <div class="absolute -bottom-6 -left-6 bg-[#172536] text-[#F8F5EF] px-6 py-4 rounded-2xl shadow-xl hidden sm:block border border-white/10">
+                        <p class="font-serif text-lg italic text-[#D9D1E6]">"A confidential space"</p>
+                        <p class="text-xs font-semibold tracking-wider uppercase text-[#C7DCE1] mt-0.5">Monsey, NY Practice</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-[#172536] text-white py-14 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-white/15">
+            <div class="pt-4 md:pt-0 px-4">
+                <h3 class="font-serif text-2xl md:text-3xl font-light tracking-wide text-[#F8F5EF]">FAMILY COUNSELING</h3>
+                <p class="text-xs uppercase tracking-widest text-[#C7DCE1] mt-2">Emotional well-being & support</p>
+            </div>
+            <div class="pt-6 md:pt-0 px-4">
+                <h3 class="font-serif text-2xl md:text-3xl font-light tracking-wide text-[#F8F5EF]">COACHING & GUIDANCE</h3>
+                <p class="text-xs uppercase tracking-widest text-[#C7DCE1] mt-2">Purposeful next steps</p>
+            </div>
+            <div class="pt-6 md:pt-0 px-4">
+                <h3 class="font-serif text-2xl md:text-3xl font-light tracking-wide text-[#F8F5EF]">VALUES-BASED APPROACH</h3>
+                <p class="text-xs uppercase tracking-widest text-[#C7DCE1] mt-2">Orthodox Jewish values</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 md:py-36 px-6 md:px-12 bg-[#F8F5EF]">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            <!-- Left: Editorial Quote & Practice Statement Card -->
+            <div class="lg:col-span-5 relative">
+                <div class="p-10 rounded-[2.5rem] bg-[#172536] text-white shadow-2xl relative overflow-hidden border border-white/10 space-y-6">
+                    <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-[#B86F5D]/20 rounded-full blur-2xl"></div>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-[#C7DCE1]">PROFESSIONAL PRACTICE</span>
+                    <h3 class="font-serif text-3xl sm:text-4xl text-[#F8F5EF] font-normal leading-snug">
+                        "Creating a values-centered environment for reflection and growth."
+                    </h3>
+                    <div class="pt-4 border-t border-white/15 flex items-center justify-between">
+                        <div>
+                            <span class="block font-serif text-xl">Leia Bleich</span>
+                            <span class="text-xs text-[#C7DCE1] uppercase tracking-wider">AAPC · CMCC</span>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-[#B86F5D] flex items-center justify-center text-white">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Editorial Content -->
+            <div class="lg:col-span-7 space-y-8">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-[#B86F5D]">MEET LEIA</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-normal text-[#172536] mt-3 leading-tight">
+                        Understanding the person behind the challenge.
+                    </h2>
+                </div>
+
+                <div class="space-y-6 text-lg text-[#39434C] font-normal leading-relaxed">
+                    <p>
+                        Leia Bleich, AAPC, CMCC, provides family counseling and coaching focused on the psychological and emotional well-being of individual family members.
+                    </p>
+                    <p>
+                        Her approach is Torah-based and grounded in Orthodox Jewish values, creating a values-centered environment for reflection, understanding, and meaningful growth.
+                    </p>
+                </div>
+
+                <!-- Credential Display -->
+                <div class="pt-4 flex items-center space-x-6">
+                    <div class="inline-flex items-center px-4 py-2 rounded-xl bg-[#C7DCE1]/40 border border-[#C7DCE1] text-sm font-semibold tracking-wide text-[#172536]">
+                        AAPC · CMCC
+                    </div>
+                    <div class="text-sm text-[#39434C] italic font-serif text-xl">
+                        Monsey, New York
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-24 md:py-32 px-6 md:px-12 bg-[#D9D1E6]/40 text-center relative overflow-hidden">
+        <div class="max-w-4xl mx-auto space-y-6">
+            <h2 class="font-serif text-4xl sm:text-6xl md:text-7xl font-normal text-[#172536] leading-tight">
+                Clarity can begin with a conversation.
+            </h2>
+            <p class="text-lg sm:text-xl text-[#39434C] max-w-2xl mx-auto font-normal">
+                A thoughtful space to pause, understand, reflect, and consider what comes next.
+            </p>
+            <div class="w-16 h-1 bg-[#B86F5D] mx-auto rounded-full mt-8 animate-pulse"></div>
+        </div>
+    </section>
+
+    <section id="support" class="py-24 md:py-36 px-6 md:px-12 bg-[#F8F5EF]">
+        <div class="max-w-5xl mx-auto space-y-12">
+            
+            <div class="text-center max-w-2xl mx-auto space-y-4">
+                <span class="text-xs font-semibold uppercase tracking-widest text-[#B86F5D]">AREAS OF FOCUS</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-normal text-[#172536]">
+                    Where Support Can Begin
+                </h2>
+            </div>
+
+            <!-- Accordion List -->
+            <div class="space-y-4" id="accordion-container">
+                
+                <!-- Row 1 -->
+                <div class="support-item bg-white/70 border border-[#172536]/10 rounded-2xl overflow-hidden transition-all duration-300 shadow-sm hover:shadow-md">
+                    <button class="accordion-btn w-full px-6 py-6 sm:px-8 sm:py-8 text-left flex items-center justify-between focus:outline-none">
+                        <div class="flex items-center space-x-6 sm:space-x-10">
+                            <span class="font-serif text-2xl sm:text-3xl text-[#B86F5D] font-light">01</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-[#172536] font-normal">Family Counseling</h3>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-[#C7DCE1]/40 flex items-center justify-center transform transition-transform duration-300 chevron-icon">
+                            <svg class="w-5 h-5 text-[#172536]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out px-6 sm:px-8">
+                        <div class="pb-8 pt-2 border-t border-[#172536]/5 text-lg text-[#39434C] space-y-4">
+                            <p>Support focused on the psychological and emotional well-being of individual family members.</p>
+                            <div class="inline-flex items-center text-xs uppercase tracking-wider text-[#B86F5D] font-semibold bg-[#B86F5D]/10 px-3 py-1.5 rounded-lg">
+                                Focused Support & Guidance
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="support-item bg-white/70 border border-[#172536]/10 rounded-2xl overflow-hidden transition-all duration-300 shadow-sm hover:shadow-md">
+                    <button class="accordion-btn w-full px-6 py-6 sm:px-8 sm:py-8 text-left flex items-center justify-between focus:outline-none">
+                        <div class="flex items-center space-x-6 sm:space-x-10">
+                            <span class="font-serif text-2xl sm:text-3xl text-[#B86F5D] font-light">02</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-[#172536] font-normal">Family Guidance</h3>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-[#C7DCE1]/40 flex items-center justify-center transform transition-transform duration-300 chevron-icon">
+                            <svg class="w-5 h-5 text-[#172536]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out px-6 sm:px-8">
+                        <div class="pb-8 pt-2 border-t border-[#172536]/5 text-lg text-[#39434C] space-y-4">
+                            <p>Create space to explore family challenges, relationships, and communication.</p>
+                            <div class="inline-flex items-center text-xs uppercase tracking-wider text-[#B86F5D] font-semibold bg-[#B86F5D]/10 px-3 py-1.5 rounded-lg">
+                                Communication & Connection
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="support-item bg-white/70 border border-[#172536]/10 rounded-2xl overflow-hidden transition-all duration-300 shadow-sm hover:shadow-md">
+                    <button class="accordion-btn w-full px-6 py-6 sm:px-8 sm:py-8 text-left flex items-center justify-between focus:outline-none">
+                        <div class="flex items-center space-x-6 sm:space-x-10">
+                            <span class="font-serif text-2xl sm:text-3xl text-[#B86F5D] font-light">03</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-[#172536] font-normal">Personal Growth</h3>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-[#C7DCE1]/40 flex items-center justify-center transform transition-transform duration-300 chevron-icon">
+                            <svg class="w-5 h-5 text-[#172536]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out px-6 sm:px-8">
+                        <div class="pb-8 pt-2 border-t border-[#172536]/5 text-lg text-[#39434C] space-y-4">
+                            <p>Make room for reflection, perspective, and meaningful development.</p>
+                            <div class="inline-flex items-center text-xs uppercase tracking-wider text-[#B86F5D] font-semibold bg-[#B86F5D]/10 px-3 py-1.5 rounded-lg">
+                                Reflection & Insight
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 4 -->
+                <div class="support-item bg-white/70 border border-[#172536]/10 rounded-2xl overflow-hidden transition-all duration-300 shadow-sm hover:shadow-md">
+                    <button class="accordion-btn w-full px-6 py-6 sm:px-8 sm:py-8 text-left flex items-center justify-between focus:outline-none">
+                        <div class="flex items-center space-x-6 sm:space-x-10">
+                            <span class="font-serif text-2xl sm:text-3xl text-[#B86F5D] font-light">04</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-[#172536] font-normal">Coaching & Support</h3>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-[#C7DCE1]/40 flex items-center justify-center transform transition-transform duration-300 chevron-icon">
+                            <svg class="w-5 h-5 text-[#172536]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out px-6 sm:px-8">
+                        <div class="pb-8 pt-2 border-t border-[#172536]/5 text-lg text-[#39434C] space-y-4">
+                            <p>Explore challenges, goals, and purposeful next steps.</p>
+                            <div class="inline-flex items-center text-xs uppercase tracking-wider text-[#B86F5D] font-semibold bg-[#B86F5D]/10 px-3 py-1.5 rounded-lg">
+                                Purposeful Direction
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="relative py-20 bg-[#172536] overflow-hidden">
+        <div class="w-full h-[65vh] md:h-[75vh] relative">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop" 
+                 alt="Professional couple discussion session" 
+                 class="w-full h-full object-cover opacity-85 transform scale-105 transition-transform duration-1000"
+                 onerror="this.src='https://placehold.co/1600x900/172536/C7DCE1?text=Couple+Discussion'">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#172536]/80 via-transparent to-[#172536]/60"></div>
+            
+            <div class="absolute bottom-12 left-6 md:left-16 max-w-xl space-y-3 z-10">
+                <span class="inline-block px-3.5 py-1.5 rounded-full bg-[#B86F5D] text-white text-xs font-semibold uppercase tracking-widest shadow-lg">
+                    A THOUGHTFUL APPROACH
+                </span>
+                <h3 class="font-serif text-3xl md:text-5xl text-white font-normal leading-tight">
+                    Dedicated guidance for every family member.
+                </h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 md:py-36 px-6 md:px-12 bg-[#C7DCE1]/30">
+        <div class="max-w-6xl mx-auto text-center space-y-12">
+            
+            <div class="space-y-4">
+                <h2 class="font-serif text-5xl sm:text-7xl md:text-8xl font-light tracking-tight text-[#172536]">
+                    LISTEN. <span class="italic text-[#B86F5D]">UNDERSTAND.</span> MOVE FORWARD.
+                </h2>
+            </div>
+
+            <div class="w-24 h-px bg-[#172536]/20 mx-auto"></div>
+
+            <p class="text-xl sm:text-2xl font-serif text-[#39434C] max-w-2xl mx-auto italic">
+                A Torah-based approach grounded in Orthodox Jewish values.
+            </p>
+
+        </div>
+    </section>
+
+    <section id="approach" class="py-24 md:py-36 px-6 md:px-12 bg-[#F8F5EF] relative">
+        <div class="max-w-4xl mx-auto space-y-16">
+            
+            <div class="text-center space-y-4">
+                <span class="text-xs font-semibold uppercase tracking-widest text-[#B86F5D]">THE PROCESS</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-normal text-[#172536]">
+                    A thoughtful process, one conversation at a time.
+                </h2>
+            </div>
+
+            <div class="relative pl-8 sm:pl-12 border-l-2 border-[#D9D1E6] space-y-16">
+                
+                <div class="relative group">
+                    <div class="absolute -left-[41px] sm:-left-[57px] top-0 w-6 h-6 rounded-full bg-[#B86F5D] border-4 border-[#F8F5EF] shadow-md"></div>
+                    <div class="space-y-3">
+                        <span class="font-serif text-2xl text-[#B86F5D] font-semibold">01 — Listen</span>
+                        <h3 class="font-serif text-3xl text-[#172536] font-normal">Begin with understanding</h3>
+                        <p class="text-lg text-[#39434C] font-normal max-w-2xl leading-relaxed">
+                            Begin by understanding the individual, family situation, concerns, and what matters most.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <div class="absolute -left-[41px] sm:-left-[57px] top-0 w-6 h-6 rounded-full bg-[#172536] border-4 border-[#F8F5EF] shadow-md"></div>
+                    <div class="space-y-3">
+                        <span class="font-serif text-2xl text-[#B86F5D] font-semibold">02 — Reflect</span>
+                        <h3 class="font-serif text-3xl text-[#172536] font-normal">Room for perspective</h3>
+                        <p class="text-lg text-[#39434C] font-normal max-w-2xl leading-relaxed">
+                            Create room for perspective, meaningful conversation, and deeper understanding.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <div class="absolute -left-[41px] sm:-left-[57px] top-0 w-6 h-6 rounded-full bg-[#172536] border-4 border-[#F8F5EF] shadow-md"></div>
+                    <div class="space-y-3">
+                        <span class="font-serif text-2xl text-[#B86F5D] font-semibold">03 — Explore</span>
+                        <h3 class="font-serif text-3xl text-[#172536] font-normal">Consider possibilities</h3>
+                        <p class="text-lg text-[#39434C] font-normal max-w-2xl leading-relaxed">
+                            Consider possibilities and directions aligned with individual and family needs and values.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <div class="absolute -left-[41px] sm:-left-[57px] top-0 w-6 h-6 rounded-full bg-[#172536] border-4 border-[#F8F5EF] shadow-md"></div>
+                    <div class="space-y-3">
+                        <span class="font-serif text-2xl text-[#B86F5D] font-semibold">04 — Move Forward</span>
+                        <h3 class="font-serif text-3xl text-[#172536] font-normal">Thoughtful next steps</h3>
+                        <p class="text-lg text-[#39434C] font-normal max-w-2xl leading-relaxed">
+                            Identify thoughtful next steps for the journey ahead.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-24 md:py-36 px-6 md:px-12 bg-white/50">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            
+            <div class="lg:col-span-5 sticky top-32">
+                <span class="text-xs font-semibold uppercase tracking-widest text-[#B86F5D]">WHY CHOOSE THIS PRACTICE</span>
+                <h2 class="font-serif text-5xl sm:text-6xl font-normal text-[#172536] mt-4 leading-tight">
+                    Why begin here?
+                </h2>
+                <p class="text-lg text-[#39434C] mt-6 leading-relaxed">
+                    A compassionate, values-centered approach designed to honor your individual and family journey.
+                </p>
+            </div>
+
+            <div class="lg:col-span-7 space-y-10">
+                <div class="p-8 rounded-2xl bg-[#F8F5EF] border border-[#172536]/10 shadow-sm hover:shadow-md transition-shadow">
+                    <span class="text-xs uppercase tracking-widest text-[#B86F5D] font-semibold">PERSONAL</span>
+                    <h3 class="font-serif text-3xl text-[#172536] mt-2 font-normal">Thoughtful attention to the individual.</h3>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-[#F8F5EF] border border-[#172536]/10 shadow-sm hover:shadow-md transition-shadow">
+                    <span class="text-xs uppercase tracking-widest text-[#B86F5D] font-semibold">FAMILY</span>
+                    <h3 class="font-serif text-4xl text-[#172536] mt-2 font-normal">A perspective that recognizes the importance of family relationships.</h3>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-[#F8F5EF] border border-[#172536]/10 shadow-sm hover:shadow-md transition-shadow">
+                    <span class="text-xs uppercase tracking-widest text-[#B86F5D] font-semibold">VALUES</span>
+                    <h3 class="font-serif text-3xl text-[#172536] mt-2 font-normal">A Torah-based perspective grounded in Orthodox Jewish values.</h3>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-[#F8F5EF] border border-[#172536]/10 shadow-sm hover:shadow-md transition-shadow">
+                    <span class="text-xs uppercase tracking-widest text-[#B86F5D] font-semibold">PERSPECTIVE</span>
+                    <h3 class="font-serif text-3xl text-[#172536] mt-2 font-normal">Space to understand challenges and consider what comes next.</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-20 md:py-28 px-6 md:px-12 bg-[#F8F5EF] text-center">
+        <div class="max-w-3xl mx-auto space-y-8 p-10 md:p-14 rounded-3xl bg-white border border-[#172536]/10 shadow-sm">
+            <span class="text-xs font-semibold uppercase tracking-widest text-[#B86F5D]">PROFESSIONAL STANDARD</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-normal text-[#172536]">
+                Client Reflections
+            </h2>
+            <div class="w-12 h-px bg-[#B86F5D] mx-auto"></div>
+            <p class="font-serif text-2xl italic text-[#39434C]">
+                "Verified client reflections can be featured here."
+            </p>
+        </div>
+    </section>
+
+    <section class="py-24 md:py-36 px-6 md:px-12 bg-[#172536] text-white relative overflow-hidden">
+        <div class="absolute -top-32 -right-32 w-96 h-96 bg-[#D9D1E6]/10 rounded-full filter blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-32 -left-32 w-96 h-96 bg-[#B86F5D]/20 rounded-full filter blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center space-y-8 relative z-10">
+            <span class="text-xs font-semibold uppercase tracking-widest text-[#C7DCE1]">TAKE THE FIRST STEP</span>
+            
+            <h2 class="font-serif text-4xl sm:text-6xl font-normal text-white leading-tight">
+                What would moving forward look like for you?
+            </h2>
+            
+            <p class="text-lg sm:text-xl text-[#C7DCE1] max-w-2xl mx-auto font-normal leading-relaxed">
+                Start with a conversation and explore whether counseling or coaching may be the right next step for you or your family.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6 pt-6">
+                <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center px-9 py-4 rounded-full bg-[#B86F5D] text-white font-semibold hover:bg-[#a05a49] transition-all transform hover:-translate-y-0.5 shadow-xl shadow-[#B86F5D]/30 group">
+                    <span>Begin a Conversation</span>
+                    <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+                
+                <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-full border border-white/20 text-white font-semibold hover:bg-white/10 transition-colors">
+                    Schedule a Consultation
+                </a>
+            </div>
+
+            <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-center space-y-2 sm:space-y-0 sm:space-x-8 text-sm text-[#C7DCE1]">
+                <a href="tel:8452820606" class="hover:text-white transition-colors">845-282-0606</a>
+                <span class="hidden sm:inline">·</span>
+                <a href="mailto:leilableich@aol.com" class="hover:text-white transition-colors">leilableich@aol.com</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 md:py-36 px-6 md:px-12 bg-[#F8F5EF] relative">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            
+            <div class="lg:col-span-5 space-y-8">
+                <div class="space-y-4">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-[#B86F5D]">GET IN TOUCH</span>
+                    <h2 class="font-serif text-5xl sm:text-6xl font-normal text-[#172536] leading-tight">
+                        Let's Talk.
+                    </h2>
+                    <p class="text-lg text-[#39434C] leading-relaxed">
+                        Taking the first step can be simple. Reach out directly or send a message below.
+                    </p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-white border border-[#172536]/10 shadow-sm space-y-6">
+                    <div>
+                        <h3 class="font-serif text-2xl font-normal text-[#172536]">Leia Bleich, AAPC, CMCC</h3>
+                        <p class="text-sm text-[#39434C] font-medium mt-1">Family Counselor & Coach</p>
+                        <p class="text-xs text-[#39434C] uppercase tracking-wider mt-0.5">Monsey, NY</p>
+                    </div>
+
+                    <div class="space-y-3 pt-4 border-t border-[#172536]/10">
+                        <a href="tel:8452820606" class="flex items-center text-base font-semibold text-[#172536] hover:text-[#B86F5D] transition-colors">
+                            <svg class="w-5 h-5 mr-3 text-[#B86F5D]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <span>845-282-0606</span>
+                        </a>
+                        <a href="mailto:leilableich@aol.com" class="flex items-center text-base font-semibold text-[#172536] hover:text-[#B86F5D] transition-colors">
+                            <svg class="w-5 h-5 mr-3 text-[#B86F5D]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <span>leilableich@aol.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7">
+                <div class="bg-white p-8 sm:p-12 rounded-[2.5xl] shadow-xl border border-[#172536]/10 relative">
+                    
+                    <form id="contact-form" class="space-y-6" onsubmit="handleFormSubmit(event)">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="relative">
+                                <label class="block text-xs uppercase tracking-wider text-[#39434C] font-semibold mb-2">Your Name</label>
+                                <input type="text" required class="w-full px-4 py-3.5 rounded-xl bg-[#F8F5EF] border border-[#172536]/15 focus:border-[#B86F5D] focus:bg-white focus:outline-none transition-all text-[#172536]" placeholder="Full Name">
+                            </div>
+                            <div class="relative">
+                                <label class="block text-xs uppercase tracking-wider text-[#39434C] font-semibold mb-2">Email Address</label>
+                                <input type="email" required class="w-full px-4 py-3.5 rounded-xl bg-[#F8F5EF] border border-[#172536]/15 focus:border-[#B86F5D] focus:bg-white focus:outline-none transition-all text-[#172536]" placeholder="email@example.com">
+                            </div>
+                        </div>
+
+                        <div class="relative">
+                            <label class="block text-xs uppercase tracking-wider text-[#39434C] font-semibold mb-2">Phone</label>
+                            <input type="tel" class="w-full px-4 py-3.5 rounded-xl bg-[#F8F5EF] border border-[#172536]/15 focus:border-[#B86F5D] focus:bg-white focus:outline-none transition-all text-[#172536]" placeholder="(845) 000-0000">
+                        </div>
+
+                        <div class="relative">
+                            <label class="block text-xs uppercase tracking-wider text-[#39434C] font-semibold mb-2">Message</label>
+                            <textarea rows="4" required class="w-full px-4 py-3.5 rounded-xl bg-[#F8F5EF] border border-[#172536]/15 focus:border-[#B86F5D] focus:bg-white focus:outline-none transition-all text-[#172536]" placeholder="How can we help you and your family?"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 px-8 rounded-xl bg-[#B86F5D] text-white font-semibold hover:bg-[#a05a49] transition-all transform hover:-translate-y-0.5 shadow-lg shadow-[#B86F5D]/20 flex items-center justify-center space-x-2 group">
+                            <span>Send Inquiry</span>
+                            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </button>
+
+                        <div id="form-success" class="hidden p-4 rounded-xl bg-[#C7DCE1]/40 border border-[#C7DCE1] text-[#172536] text-center font-medium">
+                            Thank you for reaching out. Leia Bleich will be in touch with you shortly.
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-[#172536] text-white py-16 px-6 md:px-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between space-y-8 md:space-y-0">
+            
+            <div class="text-center md:text-left space-y-2">
+                <span class="font-serif text-2xl font-bold tracking-tight text-white">Leia Bleich</span>
+                <span class="block text-[11px] uppercase tracking-widest text-[#C7DCE1]">AAPC · CMCC · Family Counselor & Coach</span>
+            </div>
+
+            <div class="flex flex-wrap justify-center space-x-6 text-sm text-[#C7DCE1]">
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#support" class="hover:text-white transition-colors">Support</a>
+                <a href="#approach" class="hover:text-white transition-colors">Approach</a>
+                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+            </div>
+
+            <div class="text-center md:text-right space-y-1 text-sm text-[#C7DCE1]">
+                <p>845-282-0606 · leilableich@aol.com</p>
+                <p class="text-xs">Monsey, NY</p>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/10 text-center text-xs text-[#C7DCE1]/70">
+            © 2026 Leia Bleich. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        const header = document.getElementById('site-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('py-3', 'shadow-md');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('py-3', 'shadow-md');
+                header.classList.add('py-4');
+            }
+        });
+
+        const accordionBtns = document.querySelectorAll('.accordion-btn');
+        accordionBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const chevron = btn.querySelector('.chevron-icon');
+                const parentItem = btn.closest('.support-item');
+
+                accordionBtns.forEach(otherBtn => {
+                    if (otherBtn !== btn) {
+                        otherBtn.nextElementSibling.style.maxHeight = null;
+                        otherBtn.querySelector('.chevron-icon').style.transform = 'rotate(0deg)';
+                        otherBtn.closest('.support-item').classList.remove('bg-white', 'shadow-md');
+                    }
+                });
+
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    chevron.style.transform = 'rotate(0deg)';
+                    parentItem.classList.remove('bg-white', 'shadow-md');
+                } else {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    chevron.style.transform = 'rotate(180deg)';
+                    parentItem.classList.add('bg-white', 'shadow-md');
+                }
+            });
+        });
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = document.getElementById('contact-form');
+            const successMsg = document.getElementById('form-success');
+            
+            successMsg.classList.remove('hidden');
+            form.reset();
+            
+            setTimeout(() => {
+                successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }, 100);
+        }
+    </script>
+
+</body>
+</html>
